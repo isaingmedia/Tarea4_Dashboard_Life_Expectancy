@@ -1,5 +1,7 @@
 # Esperanza de vida: desarrollo y escolaridad | Life Expectancy (WHO)
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://isaingmedia-life-expectancy-who-tarea4.streamlit.app/)
+
 ## Descripción del proyecto
 
 Este proyecto tiene como propósito comunicar los resultados del análisis exploratorio de datos desarrollado en la Tarea 3, mediante un dashboard interactivo construido con Python y Streamlit. La aplicación permite explorar la esperanza de vida de los países según su nivel de desarrollo, los años de escolaridad y su evolución durante el periodo 2000–2015.
@@ -37,8 +39,9 @@ Las evidencias corresponden a las pruebas realizadas durante la ejecución local
 
 ## Dashboard publicado
 
-El enlace público estará disponible una vez finalizada la publicación en Streamlit Community Cloud.
+El dashboard interactivo se encuentra disponible públicamente en Streamlit Community Cloud. La aplicación permite explorar los datos, utilizar los filtros interactivos, consultar las visualizaciones y comprender los principales hallazgos del análisis de la esperanza de vida.
 
+[Acceder al dashboard interactivo — Life Expectancy (WHO)](https://isaingmedia-life-expectancy-who-tarea4.streamlit.app/)
 ## Hallazgos principales del análisis exploratorio de datos
 
 - Los países desarrollados presentan una esperanza de vida promedio de 79,20 años, mientras que los países en desarrollo registran un promedio de 67,11 años, con una diferencia de 12,09 años.
