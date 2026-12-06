@@ -42,6 +42,7 @@ Las evidencias corresponden a las pruebas realizadas durante la ejecución local
 El dashboard interactivo se encuentra disponible públicamente en Streamlit Community Cloud. La aplicación permite explorar los datos, utilizar los filtros interactivos, consultar las visualizaciones y comprender los principales hallazgos del análisis de la esperanza de vida.
 
 [Acceder al dashboard interactivo — Life Expectancy (WHO)](https://isaingmedia-life-expectancy-who-tarea4.streamlit.app/)
+
 ## Hallazgos principales del análisis exploratorio de datos
 
 - Los países desarrollados presentan una esperanza de vida promedio de 79,20 años, mientras que los países en desarrollo registran un promedio de 67,11 años, con una diferencia de 12,09 años.
