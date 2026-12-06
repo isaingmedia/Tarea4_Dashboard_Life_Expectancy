@@ -127,28 +127,29 @@ población.
 Los resultados muestran que los países desarrollados presentan 
 una esperanza de vida promedio de 79,20 años, mientras que en 
 los países en desarrollo es de 67,11 años, lo que representa una 
-diferencia de 12,09 años. Asimismo, observé que los países con 
-mayores años de escolaridad suelen presentar una mayor esperanza 
-de vida. Por otra parte, el promedio de esperanza de vida aumentó 
-aproximadamente de 66,8 años en 2000 a 71,6 años en 2015.
+diferencia de 12,09 años. Por otra parte, el promedio de esperanza 
+de vida aumentó aproximadamente de 66,8 años en 2000 a 71,6 años 
+en 2015.
 
 ### ¿Qué significa?
 
 Estos hallazgos permiten reconocer que existen diferencias 
-importantes en las condiciones de vida entre los países. La 
-relación entre escolaridad y esperanza de vida sugiere que la 
-educación es un aspecto relevante al estudiar el bienestar de 
-la población. Además, el aumento observado durante el periodo 
-analizado refleja una evolución favorable de la esperanza de 
-vida promedio. Sin embargo, estos resultados no permiten afirmar 
-que la educación o el nivel de desarrollo sean por sí solos las 
-causas directas de una mayor esperanza de vida.
+importantes en las condiciones de vida entre los países. Además, 
+el aumento observado durante el periodo analizado refleja una 
+evolución favorable de la esperanza de vida promedio.
+
+Los países con mayores años de escolaridad suelen presentar una 
+mayor esperanza de vida. Sin embargo, este resultado no demuestra 
+que estudiar más sea la causa directa de vivir más años, pues 
+también pueden intervenir factores económicos, sociales y de salud.
 
 ### ¿Qué se recomendaría?
 
-A partir de los resultados, recomendaría priorizar el seguimiento 
-de los indicadores de salud y educación en los países con menor 
-esperanza de vida, especialmente en aquellos en desarrollo. 
+Se recomienda identificar los países con menores niveles de 
+escolaridad y esperanza de vida, y evaluar conjuntamente sus 
+indicadores de educación y salud para orientar futuras decisiones 
+y acciones de bienestar.
+
 También sería pertinente evaluar estrategias orientadas al acceso 
 a la educación, la prevención de enfermedades y la atención en 
 salud, para determinar su contribución al bienestar de la población. 
